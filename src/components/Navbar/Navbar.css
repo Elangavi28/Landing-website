@@ -1,0 +1,28 @@
+.nav{
+    color: white;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    margin: 30px 120px;
+    cursor: pointer;
+   
+}
+.navlogo{
+    font-size: 42px;
+    font-weight: 500;
+}
+
+.menu{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 90px;
+    font-size: 18px;
+}
+.nav-contact{
+    background: #fff;
+    border-radius: 50px;
+    padding: 10px 38px;
+    color: #262626  ;
+
+}
